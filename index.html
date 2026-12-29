@@ -1,157 +1,47 @@
-<!doctype html>
-<html lang="ja">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="まなびラボは、お子さまの家庭学習と、保護者の見守りをお手伝いするアプリです。学習記録を親子で振り返りながら、次の学習を考えるきっかけに。iPad版をApp Storeで公開中です。">
-<title>まなびラボ｜子どもの家庭学習と見守りアプリ</title>
-<style>
-:root {
-  color-scheme: light;
-  --ink: #18352f;
-  --muted: #405d55;
-  --paper: #fffcf4;
-  --mint: #e1f2e7;
-  --line: #aac9ba;
-}
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: system-ui, -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif;
-  line-height: 1.8;
+﻿<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>まなびラボ｜小学生のおうち学習を、毎日の冒険に。</title><link rel="icon" href="assets/icon-192.png"><link rel="stylesheet" href="style.css">
+</head><body><header><nav><a class="brand" href="#top"><img src="assets/icon-192.png" alt="">まなびラボ</a><a class="wide" href="#features">学習と遊び</a><a class="wide" href="#price">料金</a><a class="wide" href="#faq">よくある質問</a><a class="guide" href="#guide">ご利用中の方へ <b>↘</b></a></nav></header>
+<main id="top">
+<div class="sky"><div class="hero">
+<div class="intro"><strong>小学生のための家庭学習アプリ</strong>
+<h1>おうち学習を、<br><em>毎日の冒険</em>に。</h1>
+<p>算数も、漢字も、まずは一問。<br>勉強のあとは、相棒といっしょに島を探検！</p></div>
+<div class="art"><img class="isles" src="assets/home-island.svg#both" alt=""><div class="grass"></div><img class="dino" src="assets/dino.webp" alt="冒険島で待っている恐竜の相棒"><i>✦</i><i>✦</i><i>✦</i></div>
+<div class="stores"><a class="store" href="https://apps.apple.com/jp/app/id6840004600"><span>iPad版・公開中</span>App Storeで見る　↗</a><a class="android" href="#devices">Android版 <small>審査中</small></a></div>
+</div></div>
 
-}
-main { width: min(70rem, 100% - 2rem); margin-inline: auto; }
-header { padding: 1rem 0; font-weight: 800; font-size: 1.15rem; }
-section { margin: clamp(2rem, 6vw, 4rem) 0; }
-h1, h2, h3 { line-height: 1.35; margin: 0 0 .65em; }
-h1 { font-size: clamp(1.9rem, 6vw, 3.6rem); }
-h2 { font-size: clamp(1.35rem, 4vw, 2rem); }
-h3 { font-size: 1.1rem; }
-p { margin: 0 0 .75rem; max-width: 45rem; }
-p:last-child { margin-bottom: 0; }
-.hero, .panel {
-  padding: clamp(1.25rem, 5vw, 3.5rem);
-  background: var(--mint);
-  border: 1px solid var(--line);
-  border-radius: 1.5rem;
-}
-.hero { margin-top: 0; }
-.hero .lead { font-size: clamp(1rem, 2vw, 1.2rem); }
-p, li { word-break: auto-phrase; }
-.nowrap { white-space: nowrap; }
-.badge {
-  display: inline-block;
-  margin: 0 0 .75rem;
-  padding: .15rem .8rem;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  color: var(--muted);
-  font-weight: 700;
-  font-size: .95rem;
-}
-.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
-article, details {
-  padding: 1.15rem;
-  background: #fff;
-  border: 1px solid var(--line);
-  border-radius: 1rem;
-}
-details + details { margin-top: .65rem; }
-summary { cursor: pointer; font-weight: 700; }
-details p { margin-top: .6rem; }
-.stores { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; margin: 1rem 0; }
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 3rem;
-  padding: .6rem 1.4rem;
-  color: #fff;
-  background: var(--ink);
-  border-radius: .75rem;
-  text-decoration: none;
-  font-weight: 700;
-}
-.soon {
-  display: inline-flex;
-  align-items: center;
-  min-height: 3rem;
-  padding: .6rem 1.4rem;
-  color: var(--muted);
-  background: #fff;
-  border: 1px dashed var(--line);
-  border-radius: .75rem;
-  font-weight: 700;
-}
-.small { color: var(--muted); font-size: .95rem; }
-a { color: var(--ink); }
-a:focus-visible, summary:focus-visible { outline: 3px solid #326c5a; outline-offset: 4px; }
-footer { margin: 3rem 0 2rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .95rem; }
-@media (max-width: 44rem) {
-  .cards { grid-template-columns: 1fr; }
-  .stores { flex-direction: column; align-items: stretch; }
-  .btn, .soon { justify-content: center; text-align: center; }
-}
-</style>
-</head>
-<body>
-<main>
-<header>まなびラボ</header>
+<section id="features"><div class="tag">まなびラボの一日</div><h2>勉強 → コイン → 遊び</h2>
+<div class="jump"><a href="#study">学習画面を見る ↓</a><a href="#play">遊びも本気 ↓</a></div>
+<div class="gallery flow"><article><a class="shot" href="assets/math.webp" aria-label="24÷2の問題と数字キーを拡大"><img loading="lazy" decoding="async" src="assets/math.webp" alt="24÷2の問題と数字キー" width="820" height="465"></a><h3>勉強</h3><p>今日の一問は「24÷2」。答えが浮かばないときは、ヒントを開いてみよう。</p></article>
+<article><a class="shot" href="assets/coins.webp" aria-label="15問中14問正解、ごほうび20枚の結果画面を拡大"><img loading="lazy" decoding="async" src="assets/coins.webp" alt="15問中14問正解、ごほうび20枚の結果画面" width="950" height="590"></a><h3>コイン</h3><p>今日の勉強のあとは、ホームでごほうびコイン「マナビー」を受け取ろう。</p></article>
+<article><a class="shot" href="assets/shop.webp" aria-label="マナビーの残高とショップの相棒売り場を拡大"><img loading="lazy" decoding="async" src="assets/shop.webp" alt="マナビーの残高とショップの相棒売り場" width="965" height="720"></a><h3>遊び</h3><p>ためたマナビーで、相棒のかざりを選ぼう。今日はどんな姿で冒険する？</p></article></div>
+<p class="note">画像をタップすると拡大できます。開発版の画面例です。学習記録や残高は場面ごとの架空の例で、利用できる機能はバージョンによって異なります。</p></section>
+<section id="movies"><div class="tag">動画で見る</div><h2>動画で見る、まなびラボ</h2><div class="movies"><figure><video controls playsinline preload="none" poster="videos/promo-01.jpg"><source src="videos/promo-01.mp4" type="video/mp4"></video><figcaption>勉強のあとは、冒険へ</figcaption></figure><figure><video controls playsinline preload="none" poster="videos/promo-02.jpg"><source src="videos/promo-02.mp4" type="video/mp4"></video><figcaption>教科書に合わせて、おうちで復習</figcaption></figure><figure><video controls playsinline preload="none" poster="videos/promo-03.jpg"><source src="videos/promo-03.mp4" type="video/mp4"></video><figcaption>親子で振り返る、安心の見守り</figcaption></figure></div><p class="note">画面は開発版の例です。音声：VOICEVOX 四国めたん</p></section> <div class="adventure"><section id="play"><div class="tag">ごほうびの時間</div><h2>遊びも本気</h2>
+<div class="feature"><a class="shot" href="assets/town.webp" aria-label="噴水を囲んで宿やショップが並ぶ冒険の町を拡大"><img loading="lazy" decoding="async" src="assets/town.webp" alt="噴水を囲んで宿やショップが並ぶ冒険の町" width="1000" height="750"></a><div><h3>立体絵本のような町から、<br>相棒と出発！</h3><p>噴水のそばで装備を整えたら、南の道から草原へ。道の先には、王冠をかぶったボスが待っています。</p><p class="note">冒険は開発版のゲーム描画部分を抜粋しています。操作ボタンは含みません。</p></div></div>
+<div class="gallery scenes"><article><a class="shot" href="assets/gear.webp" aria-label="星の付いた装備を身につけた主人公と相棒を拡大"><img loading="lazy" decoding="async" src="assets/gear.webp" alt="星の付いた装備を身につけた主人公と相棒" width="390" height="335"></a><h3>装備で変わる姿</h3><p>町の主人公に注目。装備を替えると、冒険中の見た目も変わります。</p></article>
+<article><a class="shot" href="assets/cat.webp" aria-label="同じ装備の主人公と着せ替えたねこを拡大"><img loading="lazy" decoding="async" src="assets/cat.webp" alt="同じ装備の主人公と着せ替えたねこ" width="390" height="335"></a><h3>AI相棒と並んで</h3><p>主人公の左にいるのは、ベレーぼうのねこ。AI相棒の表示例には、アプリ内の見本画像を使っています。</p></article>
+<article><a class="shot" href="assets/field.webp" aria-label="草原で剣を振る主人公を拡大"><img loading="lazy" decoding="async" src="assets/field.webp" alt="草原で剣を振る主人公" width="390" height="335"></a><h3>草原で一振り</h3><p>敵との間合いを見ながら、剣で攻撃。相棒もすぐそばにいます。</p></article>
+<article><a class="shot" href="assets/boss.webp" aria-label="紫の広間で守護者に挑むボス戦を拡大"><img loading="lazy" decoding="async" src="assets/boss.webp" alt="紫の広間で守護者に挑むボス戦" width="390" height="335"></a><h3>守護者と対決！</h3><p>暗い広間に浮かぶ金色の輪。相棒といっしょに、いよいよボス戦です。</p></article></div></section></div>
+<section id="more"><div class="feature"><a class="shot" href="assets/fish.webp" aria-label="夜の海で大きな魚が跳ねるまなび釣りを拡大"><img loading="lazy" decoding="async" src="assets/fish.webp" alt="夜の海で大きな魚が跳ねるまなび釣り" width="1000" height="695"></a><div><div class="tag">まなび釣り</div><h3>大物が跳ねた！<br>今は、糸をはなすとき。</h3><p>魚の動きと画面の合図を見ながら、引いたり、はなしたり。夜の海では、どんな魚に出会えるかな？</p></div></div>
+<div class="feature closet"><div><h3>マイルームで、相棒を着せ替え</h3><p>ショップで手に入れたかざりを使って、相棒の装いを選びます。持っているものの試着や着替えにマナビーはかかりません。下は開発版から抜き出した試着候補です。</p><a class="shot" href="assets/outfit.webp" aria-label="ミント色のねこにベレーぼうとエプロンを合わせた試着候補を拡大"><img loading="lazy" decoding="async" src="assets/outfit.webp" alt="ミント色のねこにベレーぼうとエプロンを合わせた試着候補" width="480" height="335"></a></div><a class="shot" href="assets/room.webp" aria-label="マイルームで相棒を選ぶ画面を拡大"><img loading="lazy" decoding="async" src="assets/room.webp" alt="マイルームで相棒を選ぶ画面" width="645" height="762"></a></div></section>
+<div class="mint"><section id="study"><div class="tag">算数と国語</div><h2>書いて、読んで、<wbr>考えてみよう。</h2>
+<div class="feature"><a class="shot" href="assets/kanji.webp" aria-label="「てんき」の「てん」を書く十字のマスを拡大"><img loading="lazy" decoding="async" src="assets/kanji.webp" alt="「てんき」の「てん」を書く十字のマス" width="820" height="1065"></a><div><h3>「てんき」の「てん」、書ける？</h3><p>十字の線を目印に、指やペンで大きく一文字。書き直したいときは、消しゴムも使えます。</p><a class="shot" href="assets/reading.webp" aria-label="「空気」の読みをひらがなで答える問題を拡大"><img loading="lazy" decoding="async" src="assets/reading.webp" alt="「空気」の読みをひらがなで答える問題" width="820" height="425"></a><h3>「空気」はなんて読む？</h3><p>文の中で下線が引かれた言葉を、ひらがなで答えます。</p></div></div>
+<div class="feature tutor"><a class="shot" href="assets/teacher.webp" aria-label="24÷2を20個と4個に分けて考えるAI先生との会話例を拡大"><img loading="lazy" decoding="async" src="assets/teacher.webp" alt="24÷2を20個と4個に分けて考えるAI先生との会話例" width="480" height="247"></a><div><h3>AI先生と、わり算を一歩ずつ</h3><p>「24÷2、どこから考えるの？」と聞いたら、まずは20個のおかしを2人で分けるところから。残りの4個はどうしよう？</p><p class="note">開発版の相談画面に架空の会話を表示した例です。</p><a href="#price">検討中の相談付きプランを見る ↓</a></div></div></section></div>
+<section id="family"><div class="tag">親子で振り返る</div><h2>「今日はどうだった？」</h2>
+<div class="feature"><a class="shot" href="assets/report.webp" aria-label="保護者向けの正解数と直近7日間の算数・国語のレポートを拡大"><img loading="lazy" decoding="async" src="assets/report.webp" alt="保護者向けの正解数と直近7日間の算数・国語のレポート" width="648" height="852"></a><div><h3>15問中、14問できたね。</h3><p>保護者画面では、今日の初回正解数や最近7日間の学習記録を確認できます。迷った一問は、どこまで分かったか聞いてみましょう。</p><a class="shot" href="assets/scope.webp" aria-label="教科書と学校で習っている単元の設定を拡大"><img loading="lazy" decoding="async" src="assets/scope.webp" alt="教科書と学校で習っている単元の設定" width="1000" height="695"></a><p>学校の進み方に合わせて、対応する教科書と単元を選べます。遊ぶ時間も保護者が設定できます。</p></div></div></section><div class="mint"><section id="guide"><div class="tag">すでにお使いの方へ</div><h2>親子で試す、使い方３ステップ</h2>
+<ol><li><h3>学校に合わせる</h3>保護者設定を開き、学年と学習範囲を確認。教科書を手元に置いて、今習っているところを選びます。</li>
+<li><h3>一問やってみる</h3>「おまかせ学習をはじめる」から挑戦。手書きの文字がうまく読み取られないときは、大きく書き直してみましょう。</li>
+<li><h3>できたことを話す</h3>学習記録を一緒に見て、昨日より進んだところを探します。迷った問題は次の復習に。</li></ol>
+<a class="shot" href="assets/home.webp" aria-label="今日のミッションとおまかせ学習をはじめるボタンを拡大"><img loading="lazy" decoding="async" src="assets/home.webp" alt="今日のミッションとおまかせ学習をはじめるボタン" width="1000" height="695"></a>
+</section></div>
+<section><div class="tag">保護者の方へ</div><h2>安心して見守るために</h2>
+<div class="safe"><div><h3>広告なし</h3>アプリ内に広告は表示されません。</div><div><h3>記録は端末内に</h3>学習記録は自動でクラウド同期されません。機種変更の前にバックアップを書き出してください。</div><div><h3>設定をPINで保護</h3>保護者設定には暗証番号を使います。復旧コードは保護者の方が大切に保管してください。</div></div></section>
+<div class="sand"><section id="price"><div class="tag">料金</div><h2>わが家に合う使い方は？</h2><div class="plans"><article><h3>まずは日々の練習から</h3><strong>無料ダウンロード</strong><p>おうちで問題に取り組んで、学習記録を親子で振り返れます。</p></article><article><small>準備中・販売前</small><h3>まなびラボ プラス</h3><strong>月額780円（予定）</strong><p>AI先生との会話、AIの画像づくり、音声での学習、保護者の学習相談など、AI機能をまるごと使えます。冒険や釣りの追加ステージも遊べます。販売開始はストアでお知らせします。</p></article></div></section></div>
+<section id="faq"><div class="tag">よくある質問</div><h2>使い始める前に</h2>
+<details><summary>どんな教科書でも使えますか？</summary><p>対応する教科書や単元は学年・教科により異なります。保護者設定の選択肢をご確認ください。</p></details>
+<details><summary>機種変更のとき、記録はどうなりますか？</summary><p>元の端末で学習データのバックアップを書き出し、大切に保管してください。復元にはそのファイルが必要です。</p></details>
+<details><summary>AI先生への相談は今すぐ使えますか？</summary><p>月額プランでの相談はまだ申し込めません。外部AIへの相談には入力内容の送信が必要です。氏名や学校名などの個人情報は入力しないでください。</p></details>
+<details><summary>料金はどこで確認できますか？</summary><p>ダウンロード前にストアで最新の表示をご確認ください。月額780円のプランは準備中で、まだ販売していません。</p></details></section>
+<div class="mint"><section id="devices"><h2>今日の一問から、<wbr>冒険に出よう。</h2><p>iPad版はApp Storeで公開中。対応するOSはストアでご確認ください。</p><a class="store" href="https://apps.apple.com/jp/app/id6840004600">App Storeで見る　↗</a><p>Android版はGoogle Playで審査中です。</p></section></div></main>
+<footer>© 2026 まなびラボ　<a href="https://hanamasaotoko-ctrl.github.io/manabilab-privacy/privacy.html">プライバシーポリシー ↗</a></footer></body></html>
 
-<section class="hero">
-<p class="badge">iPad版をApp Storeで公開中</p>
-<h1>親子で、今日の学びを<br><span class="nowrap">少しずつ。</span></h1>
-<p class="lead">まなびラボは、お子さまの家庭学習と、保護者の見守りをお手伝いするアプリです。取り組んだ内容や学習の記録を振り返りながら、親子で次の学習を考えるきっかけにしてください。</p>
-<div class="stores">
-<a class="btn" href="https://apps.apple.com/jp/app/id6840004600">App Storeからダウンロード（無料）</a>
-<span class="soon">Android版は準備中</span>
-</div>
-</section>
-
-<section>
-<h2>できること</h2>
-<div class="cards">
-<article><h3>おうちでの毎日の学習</h3>
-<p>お子さまのペースやご家庭の生活に合わせて、日々の学習にお使いいただけます。</p></article>
-<article><h3>学習記録を親子で振り返り</h3>
-<p>これまでの進み具合や履歴を確認できます。「今日は何をしたかな」「次はどこに取り組もう」と、親子で話しながらご利用ください。</p></article>
-<article><h3>保護者と一緒に</h3>
-<p>お子さまの学習状況に合わせて、保護者が設定や学習の確認を行えます。保護者設定には暗証番号（PIN）と復旧コードがあります。</p></article>
-</div>
-</section>
-
-<section class="panel">
-<h2>学習記録は端末内に保存</h2>
-<p>お子さまの学習記録や手書きの内容は端末内に保存し、運営者のサーバーへ送信しません。学習記録の自動クラウド同期も行いません。</p>
-<p>本バージョンでは、対話型AIや生成AIへの送信は行いません。アプリ内に広告は表示されません。</p>
-</section>
-
-<section>
-<h2>対応端末</h2>
-<p>iPad版（iPadOS 15.0以降）をApp Storeで公開中です。<br>Android版は準備中です。公開までしばらくお待ちください。</p>
-<div class="stores">
-<a class="btn" href="https://apps.apple.com/jp/app/id6840004600">App Storeで見る</a>
-<span class="soon">Android版は準備中</span>
-</div>
-</section>
-
-<section>
-<h2>よくある質問</h2>
-<details><summary>どんなアプリですか？</summary><p>お子さまの家庭学習と、保護者の見守りをお手伝いする学習アプリです。</p></details>
-<details><summary>どの端末で使えますか？</summary><p>iPad（iPadOS 15.0以降）で使えます。Android版は準備中です。</p></details>
-<details><summary>料金はかかりますか？</summary><p>現在は無料でダウンロードできます。</p></details>
-<details><summary>学習記録はどこに保存されますか？</summary><p>使っている端末内に保存されます。運営者のサーバーへの送信や、自動クラウド同期は行いません。</p></details>
-<details><summary>端末の故障や機種変更に備えられますか？</summary><p>学習データのバックアップを書き出し、復元する機能があります。保護者の方がバックアップを保管してください。</p></details>
-</section>
-
-<footer>
-<p><a href="https://hanamasaotoko-ctrl.github.io/manabilab-privacy/privacy.html">プライバシーポリシー</a></p>
-<p>© 2026 まなびラボ</p>
-</footer>
-</main>
-</body>
-</html>
