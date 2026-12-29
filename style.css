@@ -109,3 +109,7 @@ article,.cards>*,.plans>*{min-width:0}
 .pair figcaption{font-size:14px}.stores .android{font-size:14px}
 }
 @media(max-width:360px){.scan b{font-size:14px}.scan{font-size:12px}.stores .android{font-size:12px}}
+
+.scans{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 40px;margin:12px auto 25px}
+.scans .scan,#devices .scans .scan{margin:0}
+.scan img{background:#fff}
